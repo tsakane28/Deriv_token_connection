@@ -3,6 +3,8 @@ import json
 import websocket
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load environment variables from .env file (if any)
 load_dotenv()
 
